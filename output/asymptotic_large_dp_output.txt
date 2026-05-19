@@ -1,0 +1,26 @@
+************************************************************
+LCS Analysis Output
+Input File: asymptotic_large_dp.txt
+Generated: 2026-05-19 15:37:14
+Sequences Parsed: 2
+Brute Force Combined-Length Limit: 35
+************************************************************
+
+------------------------------------------------------------
+Pair #1
+String 1 Label: Large_A
+String 1 Length: 60
+String 1 Content: AGGTABAGGTABAGGTABAGGTABAGGTABAGGTABAGGTABAGGTABAGGTABAGGTAB
+String 2 Label: Large_B
+String 2 Length: 63
+String 2 Content: GXTXAYBGXTXAYBGXTXAYBGXTXAYBGXTXAYBGXTXAYBGXTXAYBGXTXAYBGXTXAYB
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: GTABGTABGTABGTABGTABGTABGTABGTABGTAB
+LCS Length: 36
+Comparisons: 3780
+Execution Time: 261406 ns (0.261406 ms)
+
+[Brute Force]
+Skipped: combined input length 123 exceeds configured brute-force limit 35.
+

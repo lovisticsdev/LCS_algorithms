@@ -1,0 +1,6 @@
+Test1_Standard_A = XMJYAUZ
+Test1_Standard_B = MZJAWXU
+Test2_Distinct_A = ABCDEF
+Test2_Distinct_B = GHIJKL
+Test3_Identical_A = HELLOWORLD
+Test3_Identical_B = HELLOWORLD

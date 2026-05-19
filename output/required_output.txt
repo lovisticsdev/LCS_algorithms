@@ -1,0 +1,116 @@
+************************************************************
+LCS Analysis Output
+Input File: required.txt
+Generated: 2026-05-19 15:37:15
+Sequences Parsed: 4
+Brute Force Combined-Length Limit: 35
+************************************************************
+
+------------------------------------------------------------
+Pair #1
+String 1 Label: S1
+String 1 Length: 29
+String 1 Content: ACCGGTCGACTGCGCGGAAGCCGGCCGAA
+String 2 Label: S2
+String 2 Length: 28
+String 2 Content: GTCGTTCGGAATGCCGTTGCTCTGTAAA
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: GTCGTCGGAAGCCGGCCGAA
+LCS Length: 20
+Comparisons: 812
+Execution Time: 57896 ns (0.057896 ms)
+
+[Brute Force]
+Skipped: combined input length 57 exceeds configured brute-force limit 35.
+
+------------------------------------------------------------
+Pair #2
+String 1 Label: S1
+String 1 Length: 29
+String 1 Content: ACCGGTCGACTGCGCGGAAGCCGGCCGAA
+String 2 Label: S3
+String 2 Length: 40
+String 2 Content: ATTGCATTGCATGGGCGCGATGCATTTGGTTAATTCCTCG
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: ATGCTGCGCGGAGCGGCCG
+LCS Length: 19
+Comparisons: 1160
+Execution Time: 85797 ns (0.085797 ms)
+
+[Brute Force]
+Skipped: combined input length 69 exceeds configured brute-force limit 35.
+
+------------------------------------------------------------
+Pair #3
+String 1 Label: S1
+String 1 Length: 29
+String 1 Content: ACCGGTCGACTGCGCGGAAGCCGGCCGAA
+String 2 Label: S4
+String 2 Length: 16
+String 2 Content: CTTGCTTAAATGTGCA
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: CTTGCAAGGCA
+LCS Length: 11
+Comparisons: 464
+Execution Time: 32010 ns (0.032010 ms)
+
+[Brute Force]
+Skipped: combined input length 45 exceeds configured brute-force limit 35.
+
+------------------------------------------------------------
+Pair #4
+String 1 Label: S2
+String 1 Length: 28
+String 1 Content: GTCGTTCGGAATGCCGTTGCTCTGTAAA
+String 2 Label: S3
+String 2 Length: 40
+String 2 Content: ATTGCATTGCATGGGCGCGATGCATTTGGTTAATTCCTCG
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: TGTTGATGCCGTGCTTGTAA
+LCS Length: 20
+Comparisons: 1120
+Execution Time: 66073 ns (0.066073 ms)
+
+[Brute Force]
+Skipped: combined input length 68 exceeds configured brute-force limit 35.
+
+------------------------------------------------------------
+Pair #5
+String 1 Label: S2
+String 1 Length: 28
+String 1 Content: GTCGTTCGGAATGCCGTTGCTCTGTAAA
+String 2 Label: S4
+String 2 Length: 16
+String 2 Content: CTTGCTTAAATGTGCA
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: CTTGAATGTGCA
+LCS Length: 12
+Comparisons: 448
+Execution Time: 28908 ns (0.028908 ms)
+
+[Brute Force]
+Skipped: combined input length 44 exceeds configured brute-force limit 35.
+
+------------------------------------------------------------
+Pair #6
+String 1 Label: S3
+String 1 Length: 40
+String 1 Content: ATTGCATTGCATGGGCGCGATGCATTTGGTTAATTCCTCG
+String 2 Label: S4
+String 2 Length: 16
+String 2 Content: CTTGCTTAAATGTGCA
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: CTTGCTTAAATTG
+LCS Length: 13
+Comparisons: 640
+Execution Time: 40050 ns (0.040050 ms)
+
+[Brute Force]
+Skipped: combined input length 56 exceeds configured brute-force limit 35.
+

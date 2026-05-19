@@ -1,0 +1,30 @@
+************************************************************
+LCS Analysis Output
+Input File: asymptotic_len14.txt
+Generated: 2026-05-19 15:37:15
+Sequences Parsed: 2
+Brute Force Combined-Length Limit: 35
+************************************************************
+
+------------------------------------------------------------
+Pair #1
+String 1 Label: Len14_A
+String 1 Length: 14
+String 1 Content: AATCCGGTTAATCC
+String 2 Label: Len14_B
+String 2 Length: 14
+String 2 Content: TTGGCCAATTGGCC
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: TGGAATCC
+LCS Length: 8
+Comparisons: 196
+Execution Time: 19370 ns (0.019370 ms)
+
+[Brute Force]
+LCS: TGGAATCC
+LCS Length: 8
+Comparisons: 63454
+Execution Time: 2728443 ns (2.728443 ms)
+Verification: DP and Brute Force LCS lengths match.
+

@@ -1,0 +1,26 @@
+************************************************************
+LCS Analysis Output
+Input File: asymptotic_len20.txt
+Generated: 2026-05-19 15:37:15
+Sequences Parsed: 2
+Brute Force Combined-Length Limit: 35
+************************************************************
+
+------------------------------------------------------------
+Pair #1
+String 1 Label: Len20_A
+String 1 Length: 20
+String 1 Content: AATCCGGTTAAATCCGGTTA
+String 2 Label: Len20_B
+String 2 Length: 20
+String 2 Content: TTGGCCAATTTTGGCCAATT
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: TGGAATGGTT
+LCS Length: 10
+Comparisons: 400
+Execution Time: 31659 ns (0.031659 ms)
+
+[Brute Force]
+Skipped: combined input length 40 exceeds configured brute-force limit 35.
+

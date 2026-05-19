@@ -1,0 +1,30 @@
+************************************************************
+LCS Analysis Output
+Input File: asymptotic_len10.txt
+Generated: 2026-05-19 15:37:15
+Sequences Parsed: 2
+Brute Force Combined-Length Limit: 35
+************************************************************
+
+------------------------------------------------------------
+Pair #1
+String 1 Label: Len10_A
+String 1 Length: 10
+String 1 Content: AATCCGGTTA
+String 2 Label: Len10_B
+String 2 Length: 10
+String 2 Content: TTGGCCAATT
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: TGGTT
+LCS Length: 5
+Comparisons: 100
+Execution Time: 76669 ns (0.076669 ms)
+
+[Brute Force]
+LCS: TGGTT
+LCS Length: 5
+Comparisons: 4573
+Execution Time: 7673501 ns (7.673501 ms)
+Verification: DP and Brute Force LCS lengths match.
+

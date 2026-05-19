@@ -1,0 +1,338 @@
+************************************************************
+LCS Analysis Output
+Input File: test_correctness.txt
+Generated: 2026-05-19 15:37:15
+Sequences Parsed: 6
+Brute Force Combined-Length Limit: 35
+************************************************************
+
+------------------------------------------------------------
+Pair #1
+String 1 Label: Test1_Standard_A
+String 1 Length: 7
+String 1 Content: XMJYAUZ
+String 2 Label: Test1_Standard_B
+String 2 Length: 7
+String 2 Content: MZJAWXU
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: MJAU
+LCS Length: 4
+Comparisons: 49
+Execution Time: 8139 ns (0.008139 ms)
+
+[Brute Force]
+LCS: MJAU
+LCS Length: 4
+Comparisons: 964
+Execution Time: 97969 ns (0.097969 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #2
+String 1 Label: Test1_Standard_A
+String 1 Length: 7
+String 1 Content: XMJYAUZ
+String 2 Label: Test2_Distinct_A
+String 2 Length: 6
+String 2 Content: ABCDEF
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: A
+LCS Length: 1
+Comparisons: 42
+Execution Time: 5379 ns (0.005379 ms)
+
+[Brute Force]
+LCS: A
+LCS Length: 1
+Comparisons: 1631
+Execution Time: 35765 ns (0.035765 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #3
+String 1 Label: Test1_Standard_A
+String 1 Length: 7
+String 1 Content: XMJYAUZ
+String 2 Label: Test2_Distinct_B
+String 2 Length: 6
+String 2 Content: GHIJKL
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: J
+LCS Length: 1
+Comparisons: 42
+Execution Time: 5427 ns (0.005427 ms)
+
+[Brute Force]
+LCS: J
+LCS Length: 1
+Comparisons: 1355
+Execution Time: 30480 ns (0.030480 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #4
+String 1 Label: Test1_Standard_A
+String 1 Length: 7
+String 1 Content: XMJYAUZ
+String 2 Label: Test3_Identical_A
+String 2 Length: 10
+String 2 Content: HELLOWORLD
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: 
+LCS Length: 0
+Comparisons: 70
+Execution Time: 7375 ns (0.007375 ms)
+
+[Brute Force]
+LCS: 
+LCS Length: 0
+Comparisons: 19447
+Execution Time: 411306 ns (0.411306 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #5
+String 1 Label: Test1_Standard_A
+String 1 Length: 7
+String 1 Content: XMJYAUZ
+String 2 Label: Test3_Identical_B
+String 2 Length: 10
+String 2 Content: HELLOWORLD
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: 
+LCS Length: 0
+Comparisons: 70
+Execution Time: 6503 ns (0.006503 ms)
+
+[Brute Force]
+LCS: 
+LCS Length: 0
+Comparisons: 19447
+Execution Time: 378829 ns (0.378829 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #6
+String 1 Label: Test1_Standard_B
+String 1 Length: 7
+String 1 Content: MZJAWXU
+String 2 Label: Test2_Distinct_A
+String 2 Length: 6
+String 2 Content: ABCDEF
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: A
+LCS Length: 1
+Comparisons: 42
+Execution Time: 5495 ns (0.005495 ms)
+
+[Brute Force]
+LCS: A
+LCS Length: 1
+Comparisons: 1547
+Execution Time: 46644 ns (0.046644 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #7
+String 1 Label: Test1_Standard_B
+String 1 Length: 7
+String 1 Content: MZJAWXU
+String 2 Label: Test2_Distinct_B
+String 2 Length: 6
+String 2 Content: GHIJKL
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: J
+LCS Length: 1
+Comparisons: 42
+Execution Time: 7128 ns (0.007128 ms)
+
+[Brute Force]
+LCS: J
+LCS Length: 1
+Comparisons: 1355
+Execution Time: 32995 ns (0.032995 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #8
+String 1 Label: Test1_Standard_B
+String 1 Length: 7
+String 1 Content: MZJAWXU
+String 2 Label: Test3_Identical_A
+String 2 Length: 10
+String 2 Content: HELLOWORLD
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: W
+LCS Length: 1
+Comparisons: 70
+Execution Time: 16102 ns (0.016102 ms)
+
+[Brute Force]
+LCS: W
+LCS Length: 1
+Comparisons: 14422
+Execution Time: 274587 ns (0.274587 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #9
+String 1 Label: Test1_Standard_B
+String 1 Length: 7
+String 1 Content: MZJAWXU
+String 2 Label: Test3_Identical_B
+String 2 Length: 10
+String 2 Content: HELLOWORLD
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: W
+LCS Length: 1
+Comparisons: 70
+Execution Time: 6693 ns (0.006693 ms)
+
+[Brute Force]
+LCS: W
+LCS Length: 1
+Comparisons: 14422
+Execution Time: 264184 ns (0.264184 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #10
+String 1 Label: Test2_Distinct_A
+String 1 Length: 6
+String 1 Content: ABCDEF
+String 2 Label: Test2_Distinct_B
+String 2 Length: 6
+String 2 Content: GHIJKL
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: 
+LCS Length: 0
+Comparisons: 36
+Execution Time: 4288 ns (0.004288 ms)
+
+[Brute Force]
+LCS: 
+LCS Length: 0
+Comparisons: 923
+Execution Time: 17561 ns (0.017561 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #11
+String 1 Label: Test2_Distinct_A
+String 1 Length: 6
+String 1 Content: ABCDEF
+String 2 Label: Test3_Identical_A
+String 2 Length: 10
+String 2 Content: HELLOWORLD
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: E
+LCS Length: 1
+Comparisons: 60
+Execution Time: 6543 ns (0.006543 ms)
+
+[Brute Force]
+LCS: E
+LCS Length: 1
+Comparisons: 7092
+Execution Time: 131289 ns (0.131289 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #12
+String 1 Label: Test2_Distinct_A
+String 1 Length: 6
+String 1 Content: ABCDEF
+String 2 Label: Test3_Identical_B
+String 2 Length: 10
+String 2 Content: HELLOWORLD
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: E
+LCS Length: 1
+Comparisons: 60
+Execution Time: 6027 ns (0.006027 ms)
+
+[Brute Force]
+LCS: E
+LCS Length: 1
+Comparisons: 7092
+Execution Time: 130505 ns (0.130505 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #13
+String 1 Label: Test2_Distinct_B
+String 1 Length: 6
+String 1 Content: GHIJKL
+String 2 Label: Test3_Identical_A
+String 2 Length: 10
+String 2 Content: HELLOWORLD
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: HL
+LCS Length: 2
+Comparisons: 60
+Execution Time: 6351 ns (0.006351 ms)
+
+[Brute Force]
+LCS: HL
+LCS Length: 2
+Comparisons: 3950
+Execution Time: 124565 ns (0.124565 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #14
+String 1 Label: Test2_Distinct_B
+String 1 Length: 6
+String 1 Content: GHIJKL
+String 2 Label: Test3_Identical_B
+String 2 Length: 10
+String 2 Content: HELLOWORLD
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: HL
+LCS Length: 2
+Comparisons: 60
+Execution Time: 6504 ns (0.006504 ms)
+
+[Brute Force]
+LCS: HL
+LCS Length: 2
+Comparisons: 3950
+Execution Time: 128637 ns (0.128637 ms)
+Verification: DP and Brute Force LCS lengths match.
+
+------------------------------------------------------------
+Pair #15
+String 1 Label: Test3_Identical_A
+String 1 Length: 10
+String 1 Content: HELLOWORLD
+String 2 Label: Test3_Identical_B
+String 2 Length: 10
+String 2 Content: HELLOWORLD
+------------------------------------------------------------
+[Dynamic Programming]
+LCS: HELLOWORLD
+LCS Length: 10
+Comparisons: 100
+Execution Time: 10209 ns (0.010209 ms)
+
+[Brute Force]
+LCS: HELLOWORLD
+LCS Length: 10
+Comparisons: 10
+Execution Time: 1687 ns (0.001687 ms)
+Verification: DP and Brute Force LCS lengths match.
+

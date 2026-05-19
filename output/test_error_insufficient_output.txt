@@ -1,0 +1,9 @@
+************************************************************
+LCS Analysis Output
+Input File: test_error_insufficient.txt
+Generated: 2026-05-19 15:37:15
+Sequences Parsed: 1
+Brute Force Combined-Length Limit: 35
+************************************************************
+
+ERROR: At least two non-empty sequences are required for comparison.

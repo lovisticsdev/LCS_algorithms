@@ -1,0 +1,38 @@
+# Java build outputs
+bin/
+out/
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# VS Code: keep shared settings/tasks, ignore personal workspace noise
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+tmp/
+temp/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Sample outputs are intentionally trackable for this assignment.
+# Uncomment the next line if regenerated outputs should stay local only.
+# output/*.txt
